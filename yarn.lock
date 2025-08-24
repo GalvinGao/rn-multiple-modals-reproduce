@@ -5504,10 +5504,10 @@ react-native-is-edge-to-edge@^1.1.6, react-native-is-edge-to-edge@^1.1.7:
   resolved "https://registry.yarnpkg.com/react-native-is-edge-to-edge/-/react-native-is-edge-to-edge-1.2.1.tgz#64e10851abd9d176cbf2b40562f751622bde3358"
   integrity sha512-FLbPWl/MyYQWz+KwqOZsSyj2JmLKglHatd3xLZWskXOpRaio4LfEDEz8E/A6uD8QoTHW6Aobw1jbEwK7KMgR7Q==
 
-react-native-multiple-modals@^3.0.3:
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/react-native-multiple-modals/-/react-native-multiple-modals-3.0.3.tgz#d78bd675d5e1c4646c9515a27f12d59865da058f"
-  integrity sha512-sbilmu5p7FL5x+M/c8dAbCcMOondAP9RMGBzQAmJdKfyLhn8G4L3IRZFV1PvvjgdJezOlCksv2a0lrVF/oVrVA==
+react-native-multiple-modals@3.1.0:
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/react-native-multiple-modals/-/react-native-multiple-modals-3.1.0.tgz#6580321cd03494e12c62ff83203100944c7f34c9"
+  integrity sha512-kpPNhG/P8zY5Hh6EEMVM7bCSBWHKsn60lUa++dqquENYZDfXWImPJEQhaUx2by4Z5/mX1NCKeWGuBUTYv0dlTA==
 
 react-native-reanimated@~3.17.4:
   version "3.17.5"
